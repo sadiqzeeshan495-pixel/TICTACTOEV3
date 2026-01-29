@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tic Tac Toe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Tic Tac Toe</h1>
+<p>Player X vs Player O / AI</p>
+
+<div class="controls">
+    <select id="mode" onchange="modeChanged()">
+        <option value="ai" selected>Play vs AI</option>
+        <option value="pvp">Play with Friend</option>
+    </select>
+
+    <select id="difficulty" onchange="difficultyChanged()">
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard" selected>Hard</option>
+    </select>
+
+    <button onclick="showHint()">Hint</button>
+    <button onclick="resetGame()">Restart</button>
+    <button onclick="quitGame()">Quit</button>
+</div>
+
+<p id="status"></p>
+
+<div class="board">
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+</div>
+
+<!-- Sounds -->
+<audio id="clickSound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+<audio id="winSound" src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3"></audio>
+<audio id="drawSound" src="https://assets.mixkit.co/active_storage/sfx/1454/1454-preview.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
